@@ -1,4 +1,4 @@
 A parametric curve is a very fascinating feature of math.
 Unlike y=f(x), a parametric curve is defined by x and y where y is a function of t and x is another function of t.  Therefore, x and y can move independently from each other on the xy-coordinate enabling us to produce a curve that is not possible by y=f(x).
 For example, r(t) = <cos(2t), sin(t)> is a function that goes back and forth on the same path.
-The below video illustrates this.
+The below [video clip](https://youtu.be/GToRQ4Tiqrs)illustrates this.
